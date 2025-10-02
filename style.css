@@ -1,0 +1,107 @@
+:root{
+  --bg:#e9f6ff;
+  --card:#ffffff;
+  --accent:#0b66d1;
+  --muted:#55606a;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);color:#0b2545}
+.page{max-width:980px;margin:26px auto;padding:18px}
+.header-card{background:linear-gradient(180deg,#dff0ff,#e7f7ff);border-radius:18px;padding:20px;text-align:center;border:2px solid rgba(11,102,209,0.12)}
+.header-card h1{margin:0;font-size:28px}
+.subtitle{margin:6px 0 0 0;color:var(--muted)}
+.header-small{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.header-small h1{margin:0;font-size:20px}
+.back{color:var(--accent);text-decoration:none;font-weight:600}
+.center-card{background:var(--card);border-radius:14px;padding:18px;margin-top:16px;box-shadow:0 8px 24px rgba(3,30,66,0.06)}
+.menu-list{display:flex;flex-direction:column;gap:18px;padding:12px}
+.menu-item{display:block;padding:18px;border-radius:12px;background:#fff;border:2px solid rgba(3,30,66,0.08);text-decoration:none;color:#0b2545;font-weight:700;text-align:center;font-size:18px}
+.menu-item:hover{transform:translateY(-4px);transition:all .12s}
+.about{margin-top:14px;color:var(--muted)}
+.footer{margin-top:12px;text-align:center;color:var(--muted)}
+.topics{display:flex;gap:12px;flex-wrap:wrap}
+.topic-btn{padding:14px 18px;border-radius:10px;border:1px solid rgba(11,102,209,0.12);background:#f7fbff;cursor:pointer;font-weight:700}
+.card{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfeff)}
+.hidden{display:none}
+.quiz-card .q{padding:10px;border-bottom:1px dashed #eef6ff}
+.q p{margin:6px 0 8px 0}
+.q label{display:block;margin:6px 0;cursor:pointer}
+.video-container{margin:12px 0;text-align:center}
+.video-container iframe{max-width:100%;border-radius:8px}
+.meta-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-weight:700}
+.controls{display:flex;gap:8px;margin-top:12px}
+.btn{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:700}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,102,209,0.14)}
+.result{padding:12px;border-radius:10px;margin-top:12px;background:#f0fff6;border:1px solid rgba(16,185,129,0.12)}
+.meta{color:var(--muted);font-size:14px;margin-top:6px}
+.result strong{font-size:22px}
+@media (max-width:640px){
+  .page{padding:12px}
+  .menu-item{font-size:16px;padding:14px}
+  .topics{flex-direction:column}
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+
+.start-screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+  /* ЗМІНА: Використовуємо 'contain', щоб картинка повністю помістилася (не обрізалася) */
+  background: url("photo_2025-09-30_08-19-05.jpg") no-repeat center center/contain;
+  /* Якщо при 'contain' з'являться порожні смуги, а ви хочете, щоб фон був чорним: */
+  /* background-color: black; */
+}
+
+/* Заголовок */
+.start-screen h1 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+/* Кнопка */
+.start-screen button {
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-screen button:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: black;
+}
+
+/* Анімація плавної появи */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+.fade-in:nth-child(1) {
+  animation-delay: 0.5s;
+}
+
+.fade-in:nth-child(2) {
+  animation-delay: 1.5s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

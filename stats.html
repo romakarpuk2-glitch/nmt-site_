@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Статистика та прогрес</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header-small">
+      <h1>Статистика та прогрес</h1>
+      <a class="back" href="index.html">← Головне меню</a>
+    </header>
+
+    <main class="center-card">
+      <section id="statsArea" class="card"></section>
+      <canvas id="historyChart" width="640" height="180" class="hidden"></canvas>
+    </main>
+
+    <footer class="footer">
+      <small>Історія збережена у твоєму браузері. Щоб стерти — натисни «Очистити локальні дані» на головній.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script> renderStats(); </script>
+</body>
+</html>

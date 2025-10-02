@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Теми — Тести та відео</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header-small">
+      <h1>Теми — Тести та відео</h1>
+      <a class="back" href="index.html">← Головне меню</a>
+    </header>
+
+    <main class="center-card">
+      <div class="topics">
+        <button class="topic-btn" data-topic="fonetika">Фонетика. Графіка. Орфоепія</button>
+        <button class="topic-btn" data-topic="spivvidnoshennya">Співвідношення звуків і букв</button>
+        <button class="topic-btn" data-topic="orfografia">Орфографія</button>
+        <button class="topic-btn" data-topic="prefiksy">Правопис префіксів</button>
+      </div>
+
+      <div id="topicVideo" class="video-container hidden"></div>
+      <div id="topicArea" class="card hidden" aria-live="polite"></div>
+    </main>
+
+    <footer class="footer">
+      <small>Кожна тема — 10 питань. Натисни тему, переглянь відео та пройди тест.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.querySelectorAll('.topic-btn').forEach(btn=>{
+      btn.addEventListener('click', ()=> {
+        const topic = btn.dataset.topic;
+        renderTopicTest(topic);
+        document.getElementById('topicArea').classList.remove('hidden');
+      });
+    });
+  </script>
+</body>
+</html>

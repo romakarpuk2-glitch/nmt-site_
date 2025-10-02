@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Інтерактивна підготовка до НМТ — Головне меню</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header-card">
+      <h1>Інтерактивна підготовка до НМТ з української</h1>
+      <p class="subtitle">Теми: Фонетика • Орфографія • Правопис префіксів • Співвідношення звуків і букв</p>
+    </header>
+
+    <main class="center-card">
+      <nav class="menu-list" aria-label="Головне меню">
+        <a class="menu-item" href="tests.html">1. Тести та відео по темах</a>
+        <a class="menu-item" href="demo.html">2. Демонстраційний варіант НМТ (30 питань)</a>
+        <a class="menu-item" href="stats.html">3. Статистика та прогрес</a>
+        <button class="menu-item" onclick="localStorage.clear(); alert('Локальні дані очищені')">4. Очистити локальні дані</button>
+      </nav>
+
+      <section class="about">
+        <h2>Про проєкт</h2>
+        <p>Демо-сайт: тематичні тести та демо-варіант НМТ. Результати зберігаються в браузері (localStorage). Відео — твій контент, вбудований через YouTube.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Версія: демо. Для офіційного перерахунку в бали потрібна таблиця конверсій ЗНО.</small>
+    </footer>
+  </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головний екран</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Стартовий екран -->
+  <div class="start-screen">
+    <h1 class="fade-in">Ласкаво просимо на пробне НМТ</h1>
+    <button class="fade-in" onclick="location.href='demo.html'">Почати</button>
+  </div>
+</body>
+</html>

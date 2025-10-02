@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Демо НМТ — 30 питань</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header-small">
+      <h1>Демонстраційний варіант НМТ</h1>
+      <a class="back" href="index.html">← Головне меню</a>
+    </header>
+
+    <main class="center-card">
+      <div class="meta-row">
+        <div>Таймер: <span id="timer">60:00</span></div>
+        <div>Питань: 30</div>
+      </div>
+
+      <form id="demoForm" class="quiz-card" aria-live="polite"></form>
+
+      <div class="controls">
+        <button id="submitDemo" class="btn">Завершити тест</button>
+        <button id="resetDemo" class="btn ghost">Почати спочатку</button>
+      </div>
+
+      <div id="demoResult" class="result hidden"></div>
+    </main>
+
+    <footer class="footer">
+      <small>Таймер автоматично завершить тест при закінченні часу. Результати зберігаються локально.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script> initDemo(); </script>
+</body>
+</html>
